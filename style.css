@@ -1315,3 +1315,13 @@ footer a {
     background-color: #1f4a15;
     transform: translateY(-2px);
 }
+
+@media (max-width: 768px) {
+    .service-card {
+        width: min(80vw, 320px);
+        height: 230px;
+        flex: 0 0 auto;
+        box-sizing: border-box;
+        padding: 20px;
+    }
+}
