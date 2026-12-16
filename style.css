@@ -1318,10 +1318,11 @@ footer a {
 
 @media (max-width: 768px) {
     .service-card {
-        width: min(80vw, 320px);
-        height: 230px;
+        width: 220px;
+        height: 185px;
         flex: 0 0 auto;
         box-sizing: border-box;
-        padding: 20px;
+        padding: 15px;
+        font-size: 20px;
     }
 }
