@@ -1,9 +1,20 @@
 body {
-    background-image:url("images/concretebackgound.jpg");
-    background-size: cover;
-    margin: 0;
-    color: white; 
+ background-color: #E5E1E1;
 }
+  @font-face {
+    font-family: 'Eurostile';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Eurostile'), url('eurostile.woff') format('woff');
+    }
+    
+
+    @font-face {
+    font-family: 'EuroStyle Normal';
+    font-style: normal;
+    font-weight: normal;
+    src: local('EuroStyle Normal'), url('EuroStyle Normal.woff') format('woff');
+    }
 
 .company-name {
     color: darkgreen;
@@ -21,13 +32,13 @@ body {
 }
 
 .hero {
-    background-color: black;
+    background-color: white;
     padding: 8px 15px;
     text-align: center;
 }
 
 .footer {
-    background-color: #111111;
+    background-color: white;
     padding: 15px 20px;
     text-align: center;
     color: white;
@@ -36,38 +47,42 @@ body {
 }
 
 .logo {
-    width: 350px;
+    width: 225px;
     max-width: 90%;
     height: auto;
 }
 
 nav {
-    background-color: #2F6B1F;
+    background-color: #71B62BFF;
     padding: 15px 0;
     position: sticky;
     top: 0;
     z-index: 1000;
     box-shadow: 0 3px 6px rgba(0, 0, 0, 0.4);
-    text-align: center
+    text-align: center;
+    font-size: 18px;
+
    
 }
 
 nav a {
-    color: lightgrey;
+    color: white;
     text-decoration: none;
     margin: 0 20px;
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'eurostile', sans-serif;
+    letter-spacing: 1.5px;
+    font-size: 20px;
     font-weight: 600;
     margin: 0 20px;
     transition: 0.3s;
 }
 
 nav a:hover {
-    color: #C07D08;
+    color: darkgreen;
 }
 
 .enq-button {
-    background-color: #C07D08;
+    background-color: grey;
     color: white;
     padding: 10px 20px;
     text-decoration: none;
@@ -79,7 +94,7 @@ nav a:hover {
 
 .enq-button:hover {
     background-color:rgb(1, 59, 1);
-    color:#C07D08;
+    color:lightgrey;
 }
 
 .services {
@@ -90,8 +105,9 @@ nav a:hover {
 }
 
 .services-heading {
-    font-family: 'Montserrat', sans-serif;
-    color: darkgreen;
+    font-family: 'eurostile', sans-serif;
+    letter-spacing: 1.5px;
+    color: grey;
     font-size: 45px;
     margin-bottom: 10px;
     text-align: center;
@@ -103,23 +119,35 @@ nav a:hover {
     justify-content: center;
 }
 
+/* border radius 18px if rich wants rounded */
 .service-card {
-    background-color: #C07D08;
-    width: 250px;
+    background-color: #71B62BFF;
+    width: 210px;
     height: 180px;
     margin: 20px;
-    border-radius: 18px;
     display: flex;
     justify-content: space-evenly;
     align-items: center;
-    font-family: 'Montserrat', sans-serif;
+    font-family: 'eurostile', sans-serif;
+    letter-spacing: 1.5px;
     text-align: center;
     text-decoration: none;
-    font-size: 24px;
+    font-size: 20px;
     font-weight: bold;
-    color: lightgrey;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    color: white;
     transition: 0.3s;
+    clip-path: polygon(
+        25% 0,
+        75% 0,
+        100% 50%,
+        75% 100%,
+        25% 100%,
+        0 50%
+    ); 
+}
+
+.service-card-wrapper {
+    filter: drop-shadow(0 3px 3px rgba(0, 0, 0, 0.2));
 }
 
 .service-card:hover {
@@ -127,10 +155,10 @@ nav a:hover {
 }
 
 .service-page {
-    background-color: #2F6B1F;
+    background-color: #71B62BFF;
     padding: 30px 50px;
     text-align: center;
-    color: lightgrey;
+    color: white;
     margin: 30px auto;
     border-radius: 10px;
     max-width: 900px;
@@ -143,24 +171,38 @@ nav a:hover {
 }
 
 .service-page h1 {
-    color: #C07D08;
-    font-family: 'Oswald', sans-serif;
+    color: white;
+    font-family: 'eurostile', sans-serif;
+    letter-spacing: 1.5px;
 }
 
 .service-page > p {
+    font-family: 'eurostile', sans-serif;
+    letter-spacing: 1.5px;  
     font-size: 22px;
     font-style: italic;
 }
 
 .service-page h2 {
-    color: #C07D08;
+    font-family: 'eurostile', sans-serif;
+    letter-spacing: 1.5px;
+    color: darkgreen;
     font-size: 30px;
 }
 
 .service-category h3 {
-    font-family: 'Oswald', sans-serif;
-    color: #999999;
+    font-family: 'eurostile', sans-serif;
+    letter-spacing: 1.5px;
+    text-decoration: underline;
+    color: darkgreen;
     font-size: 26px;
+}
+
+.service-category p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
 }
 
 /* Global font setting */
@@ -181,7 +223,7 @@ body {
     width: fit-content;
     margin: 35px auto 50px;
     font-size: 26px;
-    background-color: #C07D08;
+    background-color: grey;
     color: white;
     padding: 18px 45px;
     text-decoration: none;
@@ -192,8 +234,8 @@ body {
 }
 
 .enquirenow-button:hover {
-    background-color:rgb(1, 59, 1);
-    color:#C07D08;
+    background-color: darkgreen;
+    color:white;
 }
 
 /* Coming Soon Pages */
@@ -304,27 +346,28 @@ body {
 }
 
 .enquiry-box {
-    background-color: #2F6B1F;
+    background-color: #71B62BFF;
     max-width: 850px;
     width: 100%;
     padding: 45px 60px 55px;
     border-radius: 10px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.35);
     text-align: center;
 }
 
 .enquiry-box h1 {
-    color: #F28C28;
-    font-family: "Oswald", sans-serif;
+    color: white;
+    font-family: "eurostile", sans-serif;
+    letter-spacing: 1.5px;
     font-size: 42px;
     margin-bottom: 15px;
 }
 
 .enquiry-intro {
-    color: #B0B0B0;
+    color: darkgreen;
     font-size: 18px;
-    font-style: italic;
     margin-bottom: 35px;
+    font-family: "Montserrat", sans-serif;
 }
 
 .enquiry-box form {
@@ -333,7 +376,7 @@ body {
 
 .enquiry-box label {
     display: block;
-    color: #A0A0A0;
+    color: white;
     font-weight: 700;
     margin: 18px 0 7px;
 }
@@ -366,7 +409,7 @@ body {
     display: block;
     margin: 35px auto 0;
     padding: 16px 45px;
-    background-color: #C07D08;
+    background-color: grey;
     color: #FFFFFF;
     border: none;
     border-radius: 6px;
@@ -378,8 +421,8 @@ body {
 }
 
 .enquire-submit:hover {
-    background-color: rgb(1, 59, 1);
-    color: #C07D08;
+    background-color: darkgreen;
+    color: white;
 }
 
 /* =========================
@@ -394,7 +437,7 @@ body {
     max-width: 1100px;
     margin: 0 auto;
     padding: 50px;
-    background-color: rgba(47, 107, 31, 0.95);
+    background-color: #71B62BFF;
     border-radius: 8px;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
 }
@@ -412,14 +455,15 @@ body {
 .about-text h1 {
     margin-top: 0;
     margin-bottom: 15px;
-    color: #C07D08;
-    font-family: "Oswald", sans-serif;
+    color: white;
+    font-family: "eurostile", sans-serif;
+    letter-spacing: 1.5px;
     font-size: 42px;
 }
 
 .about-text h2 {
     margin-bottom: 30px;
-    color: #B0B0B0;
+    color: darkgreen;
     font-family: "Montserrat", sans-serif;
     font-size: 20px;
     font-style: italic;
@@ -436,9 +480,9 @@ body {
 
 .about-ending {
     margin-top: 30px;
-    color: #C07D08 !important;
-    font-family: "Oswald", sans-serif !important;
-    font-size: 24px !important;
+    color: darkgreen !important;
+    font-family: "eurostile", sans-serif !important;
+    font-size: 30px !important;
     font-style: italic;
     font-weight: 600 !important;
 }
@@ -466,7 +510,7 @@ body {
     max-width: 1000px;
     margin: 0 auto;
     padding: 50px;
-    background-color: rgba(47, 107, 31, 0.95);
+    background-color: #71B62BFF;
     border-radius: 8px;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
 }
@@ -474,16 +518,18 @@ body {
 .contact-box h1 {
     margin-top: 0;
     margin-bottom: 15px;
-    color: #C07D08;
-    font-family: "Oswald", sans-serif;
+    color: white;
+    font-family: "eurostile", sans-serif;
+    letter-spacing: 1.5px;
     font-size: 42px;
     text-align: center;
 }
 
 .contact-box h2 {
     margin-bottom: 30px;
-    color: #B0B0B0;
-    font-family: "Montserrat", sans-serif;
+    color: darkgreen;
+    font-family: "eurostile", sans-serif;
+    letter-spacing: 1.5px;
     font-size: 20px;
     font-style: italic;
     font-weight: 600;
@@ -493,7 +539,7 @@ body {
 .contact-intro {
     max-width: 750px;
     margin: 0 auto 45px;
-    color: #B0B0B0;
+    color: white;
     font-family: "Montserrat", sans-serif;
     font-size: 17px;
     line-height: 1.7;
@@ -513,8 +559,9 @@ body {
 
 .contact-box h3 {
     margin-bottom: 20px;
-    color: #C07D08;
-    font-family: "Oswald", sans-serif;
+    color: white;
+    font-family: "eurostile", sans-serif;
+    letter-spacing: 1.5px;
     font-size: 27px;
 }
 
@@ -528,7 +575,7 @@ body {
 }
 
 .contact-details strong {
-    color: #B0B0B0;
+    color: darkgreen;
 }
 
 .contact-details a {
@@ -537,7 +584,7 @@ body {
 }
 
 .contact-details a:hover {
-    color: #C07D08;
+    color: darkgreen;
 }
 
 .facebook-section {
@@ -560,7 +607,7 @@ body {
     width: fit-content;
     margin: 45px auto 0;
     padding: 16px 45px;
-    background-color: #C07D08;
+    background-color: gray;
     color: white;
     border-radius: 6px;
     font-family: "Montserrat", sans-serif;
@@ -572,13 +619,13 @@ body {
 }
 
 .contact-enquire-button:hover {
-    background-color: rgb(1, 59, 1);
-    color: #C07D08;
+    background-color: darkgreen;
+    color: white;
 }
 
 footer {
-    background-color: #000000;
-    color: lightgrey;
+    background-color: grey;
+    color: white;
     padding: 8px 40px;
     display: flex;
     justify-content: space-between;
@@ -587,7 +634,7 @@ footer {
 }
 
 footer a {
-    color: lightgrey;
+    color: white;
     text-decoration: underline;
     display: block;
     margin-top: 8px;
@@ -601,35 +648,55 @@ footer a {
 
 .footer-right {
     text-align: right;
+    line-height: 2;
 }
 
 .footer-centre {
-    color: #C07D08;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     text-align: center;
-    align-self: center;
+    gap: 10px;
     font-size: 30px;
-    font-family: 'Oswald', sans-serif;
+    font-family: 'eurostile', sans-serif;
     font-style: italic;
     font-weight: bold;
+    margin-top: 15px;
+    color: #71B62BFF;
 }
 
-.footer-stripes {
-    width: 375px;
-    height: 8px;
-    margin: 6px auto;
-    background: repeating-linear-gradient(
-        135deg,
-        #2F6B1F 0px,
-        #2F6B1F 8px,
-        transparent 8px,
-        transparent 16px
-    );
+.footer-centre span {
+    color: #70B52C;
+    -webkit-text-stroke: 0.8px #696868;
+    paint-order: stroke fill;
+}
+
+.footer-logo {
+    width: 60px;
+    height: auto;
+    display: block;
+    margin: 0;
 }
 
 .footer-VAT {
-    color: lightgrey;
+    color: white;
     display: block;
     margin-top: 8px;
+}
+
+.footer-right {
+    gap: 2px;
+    
+}
+
+.footer-right span,
+.footer-right strong {
+    margin: 0;
+}
+
+.footer-right a {
+    margin-top: 2px;
 }
 
 .terms-page {
@@ -858,11 +925,6 @@ footer a {
         line-height: 1.2;
     }
 
-    .footer-stripes {
-        width: 100%;
-        max-width: 300px;
-    }
-
     /* =========================
        ABOUT
        ========================= */
@@ -1001,7 +1063,6 @@ footer a {
 
 .gallery {
     padding: 25px 20px 60px;
-    background-image: url("images/concretebackgound.jpg");
     background-size: auto;
     background-repeat: repeat;
     background-position: top center;
@@ -1011,7 +1072,7 @@ footer a {
     max-width: 1100px;
     margin: 0 auto;
     padding: 20px;
-    background: #2F6B1F;
+    background: #71B62BFF;
     border-radius: 8px;
 }
 
@@ -1027,18 +1088,21 @@ footer a {
 
 .gallery-header h1 {
     margin-bottom: 20px;
-    font-family: 'Oswald', sans-serif;
+    font-family: 'eurostile', sans-serif;
+    letter-spacing: 1.5px;
     font-size: 2.5rem;
     font-weight: 600;
-    color:#C07D08;
+    color:white;
 }
 
 .gallery-header p {
     margin: 0;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 1rem;
-    line-height: 1.7;
-    color:#B0B0B0;
+    font-family: 'eurostile', sans-serif;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 250;
+
+    color:darkgreen;
 }
 
 .gallery-container {
@@ -1134,10 +1198,10 @@ footer a {
 
 .collaborations h2 {
     margin: 0 0 20px;
-    font-family: 'Oswald', sans-serif;
+    font-family: 'eurostile', sans-serif;
     font-size: 25px;
     font-weight: 600;
-    color:#2F6B1F;
+    color:grey;
     font-style: italic;
 }
 
@@ -1157,10 +1221,19 @@ footer a {
     object-fit: contain;
 }
 
+.stock-list h1 {
+    font-family: 'eurostile', sans-serif;
+    letter-spacing: 1.5px;
+    color: white;
+
+}
+
 .stock-list {
     padding: 10px 20px 50px;
+    font-family: 'montserrat', sans-serif;
     text-align: center;
-    color:#C07D08
+    color:white;
+    font-size: 15px;
 }
 
 .stock-contact {
@@ -1170,16 +1243,17 @@ footer a {
     max-width: 900px;
     margin: 0 auto;
     padding: 25px 30px;
-    background: #2F6B1F;
+    background: #71B62BFF;
     border-radius: 8px;
 }
 
 .stock-tag {
     display: block;
     margin-bottom: 20px;
-    font-family: 'Oswald', sans-serif;
+    font-family: 'eurostile', sans-serif;
+    letter-spacing: 1px;
     font-size: 18px;
-    color:#C07D08;
+    color:darkgreen;
     font-style: italic;
     font-weight: 600;
 }
@@ -1187,14 +1261,14 @@ footer a {
 .sub-stock-heading {
     display: block;
     margin-bottom: -15px;
-    font-family: 'Oswald', sans-serif;
+    font-family: 'oswald', sans-serif;
     font-size: 20px;
-    color:#C07D08;
+    color:darkgreen;
     text-decoration: underline;
     font-weight: 600;
 }
 
-/* Plant brochure section */
+/* Plant brochure section (border radius 18px if rich wants rounded) */
 .brochure-section {
     box-sizing: border-box;
     width: 90%;
@@ -1202,20 +1276,22 @@ footer a {
     margin: 5px auto 30px;
     padding: 25px 30px 30px;
     text-align: center;
-    background-color: #C07D08;
-    border-radius: 12px;
+    background-color: #71B62BFF;
     box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
 }
 
 .brochure-section h2 {
-    color: lightgrey;
+    color: white;
+    font-family: 'eurostile', sans-serif;
+    letter-spacing: 1.5px;
     font-size: 30px;
     margin: 0 0 12px;
 }
 
 .brochure-section p {
-    font-family: 'Montserrat', sans-serif;
-    color:lightgrey;
+    font-family: 'eurostile', sans-serif;
+    letter-spacing: 1px;    
+    color:white;
     font-size: 16px;
     line-height: 1.7;
     margin: 0 0 22px;
@@ -1223,11 +1299,11 @@ footer a {
 
 .brochure-button {
     display: inline-block;
-    background-color: #2F6B1F;
-    color: lightgrey;
+    background-color: grey;
+    color: white;
     text-decoration: none;
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 700;
+    font-family: 'montserrat', sans-serif;
+    font-weight: 500;
     font-size: 16px;
     padding: 14px 30px;
     border-radius: 6px;
